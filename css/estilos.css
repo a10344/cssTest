@@ -1,15 +1,253 @@
-/* Projeto de CSS · Escreve aqui as tuas regras. Esta folha é carregada depois do Bootstrap. */
+
+/* Projeto de CSS · Music World */
 
 /* 1. Identidade visual, tipografia e ligações */
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121826;
+    color: #E5E7EB;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #38BDF8;
+}
+
+a {
+    text-decoration: none;
+}
+
 /* 2. Espaçamento, margens, limites e áreas da página */
+
+.pagina {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 45px;
+}
 
 /* 3. Apresentação com Flexbox */
 
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.texto-abertura {
+    flex: 1;
+}
+
+.texto-abertura h1 {
+    font-size: 36px;
+}
+
+.acao {
+    display: inline-block;
+    background-color: #38BDF8;
+    color: #121826;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
 /* 4. Grelha e cartões */
+
+.grelha-destaques {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.coluna-destaque {
+    flex: 1;
+    min-width: 220px;
+}
+
+.destaque {
+    background-color: #1E293B;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.conteudo-cartao {
+    padding: 18px;
+}
+
+.conteudo-cartao h3 {
+    margin-top: 0;
+}
 
 /* 5. Imagens e legendas */
 
+.foto-capa {
+    width: 45%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.foto-cartao {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.foto-galeria {
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.diapositivo {
+    text-align: center;
+}
+
+.diapositivo figcaption {
+    margin-top: 10px;
+}
+
 /* 6. Navbar, perguntas e controlos da galeria */
 
+.cabecalho {
+    background-color: #1E293B;
+    padding: 10px 25px;
+}
+
+.navbar-brand {
+    color: #38BDF8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #E5E7EB;
+    margin-left: 15px;
+}
+
+.accordion-button {
+    background-color: #1E293B;
+    color: #E5E7EB;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #26364B;
+    color: #38BDF8;
+}
+
+.accordion-body {
+    background-color: #1E293B;
+    color: #E5E7EB;
+}
+
+.controlos-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.controlos-galeria button {
+    background-color: #38BDF8;
+    color: #121826;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+}
+
 /* 7. Estados de interação e ajustes para diferentes ecrãs */
+
+a:hover {
+    color: #4ADE80;
+}
+
+.acao:hover {
+    background-color: #4ADE80;
+}
+
+.rodape {
+    background-color: #1E293B;
+    text-align: center;
+    padding: 25px;
+}
+
+.rodape a {
+    color: #4ADE80;
+}
+
+.nav-link:hover {
+    color: #38BDF8;
+}
+
+.ligacao-cartao {
+    color: #4ADE80;
+}
+
+.ligacao-cartao:hover {
+    color: #38BDF8;
+}
+
+@media (max-width: 700px) {
+    .apresentacao {
+        flex-wrap: wrap;
+    }
+
+    .foto-capa {
+        width: 100%;
+    }
+
+    .texto-abertura h1 {
+        font-size: 28px;
+    }
+
+    .foto-galeria {
+        height: 220px;
+    }
+}
+/* Créditos no rodapé */
+
+.rodape {
+    background-color: #1E293B;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 12px;
+}
+
+.nome-site {
+    color: #38BDF8;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.creditos {
+    margin: 15px auto;
+    font-size: 13px;
+    color: #9CA3AF;
+}
+
+.creditos summary {
+    color: #4ADE80;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.creditos p {
+    margin: 4px;
+}
+
+.rodape a {
+    color: #4ADE80;
+    font-size: 14px;
+}

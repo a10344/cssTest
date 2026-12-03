@@ -1,21 +1,23 @@
 <!doctype html>
 <html lang="pt-PT">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Nome do site]</title>
+  <title>Music World</title>
   <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="css/estilos.css">
   <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
 </head>
+
 <body>
   <!-- Podes acrescentar classes e substituir os conteúdos. Mantém os id e os atributos data-bs-* e aria-*. -->
   <header id="inicio" class="cabecalho">
     <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
       <div class="container-fluid">
-        <a class="navbar-brand" href="#inicio">[Nome do site]</a>
+        <a class="navbar-brand" href="#inicio">Music World</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
-                aria-controls="menu" aria-expanded="false" aria-label="Abrir ou fechar menu">
+          aria-controls="menu" aria-expanded="false" aria-label="Abrir ou fechar menu">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div id="menu" class="collapse navbar-collapse">
@@ -33,72 +35,83 @@
     <!-- Trabalha o alinhamento do texto e da imagem neste bloco. -->
     <section class="apresentacao" aria-labelledby="titulo">
       <div class="texto-abertura">
-        <h1 id="titulo">[Título que apresenta o teu tema]</h1>
-        <p>[A quem se destina o site? O que pode descobrir quem o visita?]</p>
+        <h1 id="titulo">Descobre o Mundo da Música</h1>
+        <p>A música faz parte do nosso dia a dia e existem estilos para todos os gostos. Neste site podes descobrir
+          diferentes géneros musicais, conhecer instrumentos e explorar o mundo dos artistas.</p>
         <a class="acao" href="#destaques">Explorar os destaques</a>
       </div>
-      <img class="foto-capa" src="img/capa.png" alt="Imagem provisória da apresentação">
+      <img class="foto-capa" src="img/capa.png"
+        alt="Multidão a assistir a um concerto com as mãos levantadas e luzes no palco.">
     </section>
 
     <section id="destaques" aria-labelledby="titulo-destaques">
-      <h2 id="titulo-destaques">[Três destaques do tema]</h2>
+      <h2 id="titulo-destaques">Explora o Mundo da Música</h2>
       <!-- Acrescenta as classes Bootstrap de grelha e de cartão nos elementos que já existem. -->
       <div class="grelha-destaques">
-          <div class="coluna-destaque">
-            <article class="destaque">
-              <img class="foto-cartao" src="img/destaque-1.png" alt="Imagem provisória do destaque 1">
-              <div class="conteudo-cartao">
-                <h3>[Título do destaque 1]</h3>
-                <p>[Explica em duas frases o que vale a pena descobrir.]</p>
-                <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
-              </div>
-            </article>
-          </div>
-          <div class="coluna-destaque">
-            <article class="destaque">
-              <img class="foto-cartao" src="img/destaque-2.png" alt="Imagem provisória do destaque 2">
-              <div class="conteudo-cartao">
-                <h3>[Título do destaque 2]</h3>
-                <p>[Explica em duas frases o que vale a pena descobrir.]</p>
-                <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
-              </div>
-            </article>
-          </div>
-          <div class="coluna-destaque">
-            <article class="destaque">
-              <img class="foto-cartao" src="img/destaque-3.png" alt="Imagem provisória do destaque 3">
-              <div class="conteudo-cartao">
-                <h3>[Título do destaque 3]</h3>
-                <p>[Explica em duas frases o que vale a pena descobrir.]</p>
-                <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
-              </div>
-            </article>
-          </div>
+        <div class="coluna-destaque">
+          <article class="destaque">
+            <img class="foto-cartao" src="img/destaque-1.png"
+              alt="Concerto de música ao vivo com instrumentos e público a assistir.">
+            <div class="conteudo-cartao">
+              <h3>Géneros Musicais</h3>
+              <p>Descobre vários estilos musicais, como Rock, Pop, Rap, Jazz e Eletrónica. Cada género tem
+                características e ritmos próprios.</p>
+              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
+            </div>
+          </article>
+        </div>
+        <div class="coluna-destaque">
+          <article class="destaque">
+            <img class="foto-cartao" src="img/destaque-2.png"
+              alt="Vários instrumentos musicais, incluindo um piano e um teclado.">
+            <div class="conteudo-cartao">
+              <h3>Instrumentos Musicais</h3>
+              <p>Conhece instrumentos como a guitarra, o piano e a bateria. Descobre como funcionam e qual é o seu papel
+                na música.</p>
+              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
+            </div>
+          </article>
+        </div>
+        <div class="coluna-destaque">
+          <article class="destaque">
+            <img class="foto-cartao" src="img/destaque-3.png"
+              alt="Cantor a atuar com um microfone acompanhado por uma banda no palco.">
+            <div class="conteudo-cartao">
+              <h3>Artistas e Bandas</h3>
+              <p>Conhece artistas e bandas que marcaram a história da música. Descobre diferentes estilos e algumas das
+                suas influências.</p>
+              <a class="ligacao-cartao" href="#galeria">Explorar a galeria</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="galeria" aria-labelledby="titulo-galeria">
-      <h2 id="titulo-galeria">Galeria</h2>
+      <h2 id="titulo-galeria">Galeria Musical</h2>
       <div id="galeria-tema" class="carousel slide" aria-label="Galeria do tema">
         <div class="carousel-inner">
-            <div class="carousel-item active">
-              <figure class="diapositivo">
-                <img class="foto-galeria" src="img/destaque-1.png" alt="Imagem provisória do destaque 1">
-                <figcaption>[Legenda da imagem 1]</figcaption>
-              </figure>
-            </div>
-            <div class="carousel-item">
-              <figure class="diapositivo">
-                <img class="foto-galeria" src="img/destaque-2.png" alt="Imagem provisória do destaque 2">
-                <figcaption>[Legenda da imagem 2]</figcaption>
-              </figure>
-            </div>
-            <div class="carousel-item">
-              <figure class="diapositivo">
-                <img class="foto-galeria" src="img/destaque-3.png" alt="Imagem provisória do destaque 3">
-                <figcaption>[Legenda da imagem 3]</figcaption>
-              </figure>
-            </div>
+          <div class="carousel-item active">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/destaque-1.png"
+                alt="Concerto de música ao vivo com instrumentos e público a assistir.">
+              <figcaption>Os concertos ao vivo juntam milhares de fãs de música.</figcaption>
+            </figure>
+          </div>
+          <div class="carousel-item">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/destaque-2.png"
+                alt="Vários instrumentos musicais, incluindo um piano e um teclado.">
+              <figcaption>Os instrumentos são essenciais para criar diferentes sons e melodias.</figcaption>
+            </figure>
+          </div>
+          <div class="carousel-item">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/destaque-3.png"
+                alt="Cantor a atuar com um microfone acompanhado por uma banda no palco.">
+              <figcaption>Os artistas dão vida à música através das suas atuações.</figcaption>
+            </figure>
+          </div>
         </div>
         <div class="controlos-galeria">
           <button type="button" data-bs-target="#galeria-tema" data-bs-slide="prev">Anterior</button>
@@ -110,47 +123,60 @@
     <section id="duvidas" aria-labelledby="titulo-duvidas">
       <h2 id="titulo-duvidas">Perguntas frequentes</h2>
       <div class="accordion" id="perguntas">
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
-                      data-bs-target="#resposta-1" aria-expanded="false" aria-controls="resposta-1">
-                [Pergunta 1 sobre o tema]
-              </button>
-            </h3>
-            <div id="resposta-1" class="accordion-collapse collapse" data-bs-parent="#perguntas">
-              <div class="accordion-body">[Resposta curta à pergunta 1.]</div>
-            </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+              data-bs-target="#resposta-1" aria-expanded="false" aria-controls="resposta-1">
+              Qual foi o primeiro género musical?
+            </button>
+          </h3>
+          <div id="resposta-1" class="accordion-collapse collapse" data-bs-parent="#perguntas">
+            <div class="accordion-body">É difícil identificar um único primeiro género musical, pois a música existe
+              desde a Antiguidade e evoluiu ao longo dos séculos.</div>
           </div>
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
-                      data-bs-target="#resposta-2" aria-expanded="false" aria-controls="resposta-2">
-                [Pergunta 2 sobre o tema]
-              </button>
-            </h3>
-            <div id="resposta-2" class="accordion-collapse collapse" data-bs-parent="#perguntas">
-              <div class="accordion-body">[Resposta curta à pergunta 2.]</div>
-            </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+              data-bs-target="#resposta-2" aria-expanded="false" aria-controls="resposta-2">
+              Quais são os géneros musicais mais conhecidos?
+            </button>
+          </h3>
+          <div id="resposta-2" class="accordion-collapse collapse" data-bs-parent="#perguntas">
+            <div class="accordion-body">Alguns dos géneros mais conhecidos são Pop, Rock, Rap, Jazz, Hip-Hop, Eletrónica
+              e Clássica.</div>
           </div>
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
-                      data-bs-target="#resposta-3" aria-expanded="false" aria-controls="resposta-3">
-                [Pergunta 3 sobre o tema]
-              </button>
-            </h3>
-            <div id="resposta-3" class="accordion-collapse collapse" data-bs-parent="#perguntas">
-              <div class="accordion-body">[Resposta curta à pergunta 3.]</div>
-            </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+              data-bs-target="#resposta-3" aria-expanded="false" aria-controls="resposta-3">
+              Qual é o instrumento musical mais popular?
+            </button>
+          </h3>
+          <div id="resposta-3" class="accordion-collapse collapse" data-bs-parent="#perguntas">
+            <div class="accordion-body">A guitarra e o piano estão entre os instrumentos mais conhecidos e utilizados em
+              vários estilos musicais.</div>
           </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="rodape">
-    <p>[Nome do site] · [Autor/a]</p>
-    <p>[Créditos das imagens: autor e origem, ou indicação de fotografia própria.]</p>
-    <a href="#inicio">Voltar ao início</a>
+    <p class="nome-site">Music World · Rúben Maurício</p>
+
+    <details class="creditos">
+      <summary>Créditos das imagens</summary>
+      <p>Capa: Jonathan Ikemura, Unsplash.</p>
+      <p>Destaque 1: Vitalii Onyshchuk, Unsplash.</p>
+      <p>Destaque 2: Feliphe Schiarolli, Unsplash.</p>
+      <p>Destaque 3: Sander Hallaste, Unsplash.</p>
+
+    </details>
+
+    <a href="#inicio">Voltar ao início ↑</a>
   </footer>
 </body>
+
 </html>
