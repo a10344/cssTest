@@ -165,16 +165,10 @@ section {
     padding: 8px 18px;
     border-radius: 8px;
 }
-
+.navbar-toggler {
+    background-color: #38bdf8;
+}
 /* 7. Estados de interação e ajustes para diferentes ecrãs */
-
-a:hover {
-    color: #4ADE80;
-}
-
-.acao:hover {
-    background-color: #4ADE80;
-}
 
 .rodape {
     background-color: #1E293B;
