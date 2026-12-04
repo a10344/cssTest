@@ -8,15 +8,15 @@
 }
 
 body {
-    background-color: #121826;
-    color: #E5E7EB;
+    background-color: #F3EBDD;
+    color: #4A3025;
     font-family: Arial, sans-serif;
     font-size: 16px;
     line-height: 1.6;
 }
 
 h1, h2, h3 {
-    color: #38BDF8;
+    color: #C8753D;
 }
 
 a {
@@ -26,8 +26,9 @@ a {
 /* 2. Espaçamento, margens, limites e áreas da página */
 
 .pagina {
-    max-width: 1100px;
-    margin: auto;
+    max-width: 1750px;
+    margin:auto;
+    margin-top: 100px;
     padding: 25px;
 }
 
@@ -53,8 +54,8 @@ section {
 
 .acao {
     display: inline-block;
-    background-color: #38BDF8;
-    color: #121826;
+    background-color: #C8753D;
+    color: #FFF9F0;
     padding: 10px 18px;
     border-radius: 8px;
     margin-top: 10px;
@@ -74,7 +75,7 @@ section {
 }
 
 .destaque {
-    background-color: #1E293B;
+    background-color: #6B4632;
     border-radius: 12px;
     overflow: hidden;
     height: 100%;
@@ -86,6 +87,10 @@ section {
 
 .conteudo-cartao h3 {
     margin-top: 0;
+}
+
+.conteudo-cartao p {
+    color: #FFF9F0;
 }
 
 /* 5. Imagens e legendas */
@@ -122,34 +127,34 @@ section {
 /* 6. Navbar, perguntas e controlos da galeria */
 
 .cabecalho {
-    background-color: #1E293B;
+    background-color: #4A3025;
     padding: 10px 25px;
 }
 
 .navbar-brand {
-    color: #38BDF8;
+    color: #E49A56;
     font-size: 24px;
     font-weight: bold;
 }
 
 .nav-link {
-    color: #E5E7EB;
+    color: #FFF9F0;
     margin-left: 15px;
 }
 
 .accordion-button {
-    background-color: #1E293B;
-    color: #E5E7EB;
+    background-color: #6B4632;
+    color: #FFF9F0;
 }
 
 .accordion-button:not(.collapsed) {
-    background-color: #26364B;
-    color: #38BDF8;
+    background-color: #4A3025;
+    color: #E49A56;
 }
 
 .accordion-body {
-    background-color: #1E293B;
-    color: #E5E7EB;
+    background-color: #6B4632;
+    color: #FFF9F0;
 }
 
 .controlos-galeria {
@@ -159,37 +164,37 @@ section {
 }
 
 .controlos-galeria button {
-    background-color: #38BDF8;
-    color: #121826;
+    background-color: #C8753D;
+    color: #FFF9F0;
     border: none;
     padding: 8px 18px;
     border-radius: 8px;
 }
 .navbar-toggler {
-    background-color: #38bdf8;
+    background-color: #E49A56;
 }
 /* 7. Estados de interação e ajustes para diferentes ecrãs */
 
 .rodape {
-    background-color: #1E293B;
+    background-color: #4A3025;
     text-align: center;
     padding: 25px;
 }
 
 .rodape a {
-    color: #4ADE80;
+    color: #E49A56;
 }
 
 .nav-link:hover {
-    color: #38BDF8;
+    color: #E49A56;
 }
 
 .ligacao-cartao {
-    color: #4ADE80;
+    color: #E49A56;
 }
 
 .ligacao-cartao:hover {
-    color: #38BDF8;
+    color: #C8753D;
 }
 
 @media (max-width: 700px) {
@@ -212,15 +217,14 @@ section {
 /* Créditos no rodapé */
 
 .rodape {
-    background-color: #1E293B;
+    background-color: #4A3025;
     text-align: center;
     padding: 25px;
     margin-top: 40px;
-    border-radius: 12px;
 }
 
 .nome-site {
-    color: #38BDF8;
+    color: #E49A56;
     font-weight: bold;
     font-size: 18px;
 }
@@ -228,11 +232,11 @@ section {
 .creditos {
     margin: 15px auto;
     font-size: 13px;
-    color: #9CA3AF;
+    color: #A98C75;
 }
 
 .creditos summary {
-    color: #4ADE80;
+    color: #E49A56;
     cursor: pointer;
     margin-bottom: 10px;
 }
@@ -242,6 +246,6 @@ section {
 }
 
 .rodape a {
-    color: #4ADE80;
+    color: #E49A56;
     font-size: 14px;
 }
